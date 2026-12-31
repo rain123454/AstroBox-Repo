@@ -1,4 +1,4 @@
- �ҟ�����ڦ�)le:PڕHI"k%!PA�C�N�
+ ����4�hOc?�:�!*�挾�ܦ���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4271,8 +4271,7 @@ force_paidp�
 com.flashingchen.wanbao腕报	quick_app"FlashingChen*)astrobox-resource-com-flashingchen-wanbao2e9b686d:media/腕报新图标-1.2.3.pngBmedia/1-封面.pngJAI资讯J额度监控J开源J	快应用J腕报RxiaomiZ
 xmrw5xringp�
 com.shatangju.play.wreckit	拆屋工	quick_app"andros92*,astrobox-resource-com-shatangju-play-wreckit2ef7c510:media/icon.pngBmedia/cover.pngJ拆除J平台J策略RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
-xmrw5xringZxmrw6p�
-com.pkr.handheld宝可梦肉鸽	quick_app"play3yy*	bkmygv1.22f7468af:media/61319.pngBmedia/63627.jpgJ	快应用J	宝可梦J宝可梦肉鸽J小米手环9ProJ离线J像素JfixedJ小米手环10proJ多人联机Jrw6J小米手环10RxiaomiZxmb9pZxmb10pZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb11nfcZxmb11p�
+xmrw5xringZxmrw6p�
 pastel-glass渐变柔光玻璃res_pack"linkshu-hub*metalglass-xiaomivela-linkshu23649070:media/图标_上传用.pngBmedia/封面_图标包.jpgJcoronaJcanopusJpastelglassRxiaomiZxmb10nfcZxmb10Zxmb11Zxmb11nfcZxmb10pZxmb9pp�
 979898363545叠色印记	watchface"mechanic42d-alt*astrobox-resource-979898363545269f8d82:media/icon.pngBmedia/cover.jpgJ彩色数字J叠色J纸艺J彩条J	立体感J双行时间J日期J电量J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
@@ -4781,9 +4780,6 @@ force_paidp�
 979809304177净空	watchface"ygzdyg*clearsky20ee90ce:media/icon.webpBmedia/fm.jpgJ存储J内存J存储空间J清理内存J清理空间J垃圾J缓存J清理缓存J内存管理J缓存管理J清理J释放JclearRxiaomiZxmb10nfcZxmb10Zxmrw6Zxmb11Zxmb11nfcZxmb9pp�
 com.bantiaoyu.flipclock翻页时钟	quick_app"bantiaoyugu*(com.bantiaoyu.flipclock_AstroBox_Release26559f8c:icon.pngB	cover.jpgJ翻页时钟J时钟J极简J工具J手环快应用J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 com.baka.wristgomoku腕上五子棋	quick_app"Nyx-233*astrobox-resource-wristgomoku2149e981:media/logo.pngBmedia/cover.jpgJ	五子棋J游戏J	快应用J联机JcanopusJ	astrolinkJ多人RxiaomiZxmb11Zxmb11nfcZxmb10pb
-force_paidp�
-com.bandrush.racer极速狂飙	quick_app"
-Wildchiken*BandRush_AstroBox_Release28be3091:media/icon.pngBmedia/cover.pngJ游戏J赛车J竞速J离线JKernRxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcb
 force_paidp�
 com.hz12863.jpdict日语词典	quick_app"hz12863*$astrobox-resource-com-hz12863-jpdict27bce762:media/icon.pngBmedia/cover.jpgJ日语J词典J学习J离线RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmws4Z
 xmws4xringp�
@@ -4819,4 +4815,10 @@ force_paidp�
 force_paidp�
 io.github.o_o1112.bandcalc极简计算器	quick_app"O-O1112*,astrobox-resource-io-github-o_o1112-bandcalc20b5e028:media/logo_192x192_circle.pngBmedia/astrobox_cover.jpgJ实用工具J	计算器J科学计算J极简J小米手环9ProRxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
+com.pkr.handheld宝可梦肉鸽	quick_app"play3yy*	bkmygv1.22e779cc5:media/61319.pngBmedia/63627.jpgJ	快应用J	宝可梦J宝可梦肉鸽J小米手环9ProJ离线J像素JfixedJ小米手环10proJ多人联机Jrw6J小米手环10RxiaomiZxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11nfcZxmb11p�
+com.bandrush.racer极速狂飙	quick_app"
+Wildchiken*BandRush_AstroBox_Release288ee6ec:media/icon.pngBmedia/cover.pngJ游戏J赛车J竞速J离线JKernRxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcb
+force_paidp�
+space_clean空间清理canopus"bantiaoyugu*astrobox-resource-space-clean29d4e684:media/icon.pngBmedia/cover.pngJ空间清理J清理J缓存JCanopusJ模块J工具RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
+force_paidp
